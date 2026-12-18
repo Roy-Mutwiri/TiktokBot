@@ -1,4 +1,4 @@
-# TiktokBot — Personal AI Avatar & Face-Dataset Pipeline
+# TiktokBot — Personal AI Avatar & Face-Dataset Pipeline. bro
 
 Build a **photorealistic talking-head avatar** of one person, driven entirely
 from that person's own existing YouTube catalogue. The repo has two halves:
