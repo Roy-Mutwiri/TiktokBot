@@ -8,7 +8,7 @@ from that person's own existing YouTube catalogue. The repo has two halves:
    needs, and stops as soon as it has enough.
 2. **The avatar runtime** — neural TTS, lip-sync, and face restoration that turn
    that dataset (plus reference images and a voice clip) into a live or
-   autonomous avatar.
+   autonomous avatar. ,
 
 The reference subject is the channel **[@ghaithabohlal](https://www.youtube.com/@ghaithabohlal)** —
 ~1,800 listed uploads of Arabic gold/forex market analysis. Crucially, these are
